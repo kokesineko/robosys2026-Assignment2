@@ -110,7 +110,7 @@ class QuizPublisher(Node):
 
     def cb(self):
         mode = str(self.get_parameter('mode').value)
-        ja_name, en_name = random.choice(BONES)
+        ja_name, en_name = random.choice(list(BONES.items()))
 
         msg = String()
         if mode == 'en_to_ja':
