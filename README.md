@@ -26,6 +26,6 @@
 $ ros2 run bone_quiz quiz_publisher
 ```
 
-# 著作権と1[]ライセンス
+# 著作権とライセンス
 - このソフトウェアパッケージは、3条項BSDライセンスの下、再頒布および使用が許可されます。
 - © 2026 Utaka Mantani
