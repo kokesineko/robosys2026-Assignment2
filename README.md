@@ -1,6 +1,7 @@
 # bone_quiz
 
-![test]()
+![test](https://github.com/kokesineko/robosys2026-Assignment2/actions/workflows/test.yml/badge.svg)
+
 
 - 骨の和名と英名に関するクイズを定期的に配信するROS 2 パッケージです。
 ## ノードとトピック
